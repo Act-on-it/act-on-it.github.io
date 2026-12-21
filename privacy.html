@@ -20,10 +20,10 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">Bus Buddies: Sort &amp; Go (Android, package <code>com.arime.busbuddies</code>) · Last updated 1 December 2026</p>
+<p class="meta">Bus Buddies: Sort &amp; Go (Android, package <code>com.arime.busbuddies</code>) · Last updated 22 December 2026</p>
 
 <div class="box">
-<p><strong>The short version.</strong> Bus Buddies works offline and keeps your progress on your device. We do not ask for your name, email, contacts, location or photos. Players under 13 (and anyone who does not tell us their age) see <strong>no ads</strong> and <strong>no analytics</strong>. Players 13 and over may see ads from Google AdMob and send anonymous gameplay statistics. Crash reports, which contain no personal information, help us fix bugs for everyone.</p>
+<p><strong>The short version.</strong> Bus Buddies works offline and keeps your progress on your device; for players 13 and over who use Google Play Games, a copy is also saved online so it follows them to a new phone (see Cloud save). We do not ask for your name, email, contacts, location or photos. Players under 13 (and anyone who does not tell us their age) see only child-directed, non-personalised, G-rated ads from Google AdMob, and no analytics. Players 13 and over may see ads from Google AdMob (personalised where they agree) and send anonymous gameplay statistics. Crash reports, which contain no personal information, help us fix bugs for everyone.</p>
 </div>
 
 <h2>Who we are</h2>
@@ -33,16 +33,19 @@
 <p>On first launch the game asks for a birth year. We use the answer once, on the device, to choose the right experience, and we store only the result ("under 13" or "13 and over"). The birth year itself is not stored or sent anywhere. If the age is under 13, or not given, the game treats the player as a child.</p>
 
 <h2>What stays on your device</h2>
-<p>Level progress, stars, coins, hints, settings (sound, music, vibration, reduced motion) and the age result are saved in the app's private storage on your device. They are not sent to us. Uninstalling the app deletes them.</p>
+<p>Level progress, stars, coins, hints, settings (sound, music, vibration, reduced motion) and the age result are saved in the app's private storage on your device. They are not sent to us, except through cloud save below. Uninstalling the app deletes the copy on your device.</p>
+
+<h2>Cloud save (13 and over only)</h2>
+<p>If you are 13 or over and have a Google Play Games profile, the game signs you in to Play Games automatically, without a sign-in screen, and keeps a copy of your stars, coins, owned and worn bus styles and purchase transaction ids in Google Cloud Firestore, so your progress follows you to a new phone. It is stored under a Firebase account id; Firebase also keeps your Play Games player id and display name with that account. Players under 13, and anyone who does not tell us their age, are never signed in and nothing of theirs is stored online. To delete your cloud save, email <a href="mailto:loudbronco@gmail.com">loudbronco@gmail.com</a>.</p>
 
 <h2>Crash reports (all players)</h2>
 <p>If the game crashes, Google Firebase Crashlytics sends us a crash report: the error and where in the code it happened, the device model, Android version, app version, and a random installation identifier so repeated crashes can be grouped. It contains no name, email, location, advertising ID or gameplay history, and is used only to find and fix bugs (this is permitted "support for internal operations" for children's apps). Reports are kept for 90 days.</p>
 
 <h2>Players under 13 (or age not given)</h2>
 <ul>
-  <li>No advertising of any kind, and no advertising SDK is started.</li>
-  <li>No analytics, no performance monitoring, no push notifications.</li>
-  <li>Purchases and links that leave the app are behind a grown-up check.</li>
+  <li>Ads are child-directed, non-personalised and limited to the G rating: the Google Mobile Ads SDK is told the player is a child (<code>tagForChildDirectedTreatment</code>), the ad SDK is configured so that child-directed requests do not use the advertising ID, and no consent form is shown. They appear between levels (every second level), as optional reward videos you choose to watch, and as a banner on menu screens, never during play.</li>
+  <li>No analytics, no performance monitoring, no push notifications, no sign-in and no cloud save.</li>
+  <li>Purchases (including restoring them) and links that leave the app are behind a grown-up check.</li>
   <li>We do not knowingly collect personal information from children. If you believe a child has sent us personal information, email us and we will delete it.</li>
 </ul>
 
@@ -51,7 +54,7 @@
   <tr><th>Service</th><th>What it does</th><th>Data it may process</th></tr>
   <tr>
     <td>Google AdMob (Google Mobile Ads SDK)</td>
-    <td>Shows ads: optional reward videos you choose to watch, and an occasional full-screen ad between levels. Rewarded ads are always opt-in; there are no ads during play.</td>
+    <td>Shows ads: a full-screen ad between levels, a banner on menu screens, and optional reward videos you choose to watch. Rewarded ads are always opt-in; there are no ads during play.</td>
     <td>Device and app information, IP address, advertising ID (where your device allows it), ad interactions and coarse location derived from IP. Used by Google to deliver, measure and, where permitted, personalise ads. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</td>
   </tr>
   <tr>
@@ -77,14 +80,14 @@
 </table>
 <p>You can change ad personalisation at any time in your device settings (Settings → Google → Ads on most Android phones) and reset or delete your advertising ID there.</p>
 
-<h2>Purchases</h2>
-<p>Purchases such as "Remove Ads" are handled by Google Play. We never see your payment details; Google tells the app only whether a purchase is valid.</p>
+<h2>Purchases (all players)</h2>
+<p>Purchases (Remove Ads, coin packs and the starter pack) are handled by Google Play, and the app uses <strong>RevenueCat</strong> (RevenueCat, Inc.) to check and restore them. We never see your payment details. RevenueCat receives your purchase history (which products were bought and when) and a random anonymous app user id it generates; for a signed-in cloud-save player (13 and over) that id is the cloud-save account id instead. No email, advertising ID or name is passed to it. See <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>. For players under 13 every purchase button, and Restore purchases, sits behind a grown-up check.</p>
 
 <h2>Sharing and selling</h2>
-<p>We do not sell personal information and do not share it except with Google as the provider of the services above. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+<p>We do not sell personal information and do not share it except with Google and RevenueCat, who process data for us as service providers for the services above. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
 <h2>Your choices and rights</h2>
-<p>Depending on where you live (for example under the GDPR, UK GDPR or US state laws such as the CCPA, and COPPA for children), you may have rights to access, delete or object to the processing of personal information. Because the game stores progress only on your device, deleting the app deletes it. For data processed by Google for ads, see <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. For anything else, email <a href="mailto:loudbronco@gmail.com">loudbronco@gmail.com</a>.</p>
+<p>Depending on where you live (for example under the GDPR, UK GDPR or US state laws such as the CCPA, and COPPA for children), you may have rights to access, delete or object to the processing of personal information. Deleting the app deletes the progress on your device; for a cloud save (13 and over), email us and we delete it. For data processed by Google for ads, see <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. For anything else, email <a href="mailto:loudbronco@gmail.com">loudbronco@gmail.com</a>.</p>
 
 <h2>Security</h2>
 <p>Data on your device is protected by Android's app sandbox. Connections made by the ad SDK use encryption in transit.</p>
